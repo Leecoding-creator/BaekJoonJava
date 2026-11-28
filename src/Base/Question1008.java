@@ -1,7 +1,6 @@
-package Base;
 import java.util.Scanner;
 
-public class Question1008 {
+class Main {
 	public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         double a, b;

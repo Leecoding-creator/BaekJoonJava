@@ -1,8 +1,7 @@
-package chep06;
 
 import java.util.Scanner;
 
-public class Question1157 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		String str = sc.next().toUpperCase(); //입력 받은 값을 대문자로 변환

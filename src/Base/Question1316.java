@@ -1,8 +1,7 @@
-package chep06;
 
 import java.util.Scanner;
 
-public class Question1316 {
+class Main {
 	public static boolean GroupWord(String word) {
         boolean[] alphabet = new boolean[26]; // 알파벳 사용 여부
         char preAl = 0; // 이전 문자 저장

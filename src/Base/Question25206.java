@@ -1,8 +1,7 @@
-package chep06;
 
 import java.util.Scanner;
 
-public class Question25206 {
+class Main {
 
     static double scorecal(double grade, String str) {
         double score = 0;

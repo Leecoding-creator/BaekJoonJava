@@ -1,8 +1,7 @@
-package chep10;
 
 import java.util.Scanner;
 
-class Question10101 {
+class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int angle1 = sc.nextInt();

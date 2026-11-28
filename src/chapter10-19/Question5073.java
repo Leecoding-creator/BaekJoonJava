@@ -1,8 +1,7 @@
-package chep10;
 
 import java.util.Scanner;
 
-public class Question5073 {
+class Main {
 	public static int[] sortNum(int[] num) { //버블 정렬
         int temp;
         boolean swapped; //교환 여부 체크하는 변수 

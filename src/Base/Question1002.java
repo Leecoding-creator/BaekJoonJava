@@ -1,8 +1,7 @@
-package Base;
 
 import java.util.Scanner;
 
-public class Question1002 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		int Test = sc.nextInt();

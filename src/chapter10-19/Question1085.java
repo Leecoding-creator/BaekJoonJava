@@ -1,8 +1,7 @@
-package chep10;
 
 import java.util.Scanner;
 
-public class Question1085 {
+class Main {
 	public static int min(int x, int y) {
 		return x<y?x:y;
 	}

@@ -1,8 +1,7 @@
-package chep09;
 
 import java.util.Scanner;
 
-public class Question1978 {
+class Main {
 	public static boolean primeNum(int num) {
 		if (num < 2) return false;
 		

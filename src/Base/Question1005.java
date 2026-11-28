@@ -1,4 +1,3 @@
-package Base;
 
 import java.util.Scanner;
 
@@ -8,7 +7,7 @@ import java.util.Scanner;
  * Y 값이 동일한 부분에 X 값이 가진 딜레이가 가장 많은 순으로 더해서
  * 값을 저장.
 */
-public class Question1005 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		

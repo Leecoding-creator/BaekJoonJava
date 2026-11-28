@@ -1,8 +1,7 @@
-package RightAnswer;
 
 import java.util.Scanner;
 
-public class Answer1003 {
+class Main {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

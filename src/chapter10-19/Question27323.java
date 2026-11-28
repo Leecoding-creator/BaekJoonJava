@@ -1,7 +1,6 @@
-package chep10;
 import java.util.Scanner;
 
-public class Question27323 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		int width = sc.nextInt(); // 너비

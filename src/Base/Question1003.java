@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class Question1003 {
+class Main {
 	static int fibonacci(int n) {
 		if(n < 0) { // -1 예외 처리
 			return 1;
@@ -31,11 +31,10 @@ public class Question1003 {
 }
 */ //위 코드는 실행 시간 초과 시간 복잡도 O(n^2) -> O(n)
 
-package Base;
 
 import java.util.Scanner;
 
-public class Question1003 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		int Test = sc.nextInt();

@@ -1,8 +1,7 @@
-package chep08;
 
 import java.util.Scanner;
 
-public class Question2745 {
+class Main {
 	public static int charToValue(char c) { // 문자 -> 숫자
 		int num = 0;
 		if(c>='0' && c<='9') {

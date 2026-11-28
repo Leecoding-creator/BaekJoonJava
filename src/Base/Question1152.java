@@ -1,8 +1,7 @@
-package chep05;
 
 import java.util.Scanner;
 
-public class Question1152 {
+class Main {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub

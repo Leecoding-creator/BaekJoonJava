@@ -1,8 +1,7 @@
-package Base;
 
 import java.util.Scanner;
 
-public class Question10869 {
+class Main {
 	static void p(int a) {
 		System.out.println(a);
 	}

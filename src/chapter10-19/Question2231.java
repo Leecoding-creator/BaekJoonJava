@@ -1,7 +1,6 @@
-package chep12;
 import java.util.Scanner;
 
-public class Question2231 {
+class Main {
 	public static int SumOfDigits(int n) {
 		int sum = n;
 		while(n>0) {

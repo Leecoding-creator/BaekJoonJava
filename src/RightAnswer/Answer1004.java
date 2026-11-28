@@ -1,4 +1,3 @@
-package RightAnswer;
 
 import java.util.Scanner;
 
@@ -13,7 +12,7 @@ class Circle {
 	}
 }
 
-public class Answer1004 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 

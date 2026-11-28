@@ -1,8 +1,7 @@
-package chep06;
 
 import java.util.Scanner;
 
-public class Question3003 {
+class Main {
 	static void need(byte pie, byte player) {
 		System.out.printf("%d ",pie - player);
 	}

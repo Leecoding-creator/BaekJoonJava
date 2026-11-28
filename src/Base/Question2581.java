@@ -1,8 +1,7 @@
-package chep09;
 
 import java.util.Scanner;
 
-public class Question2581 {
+class Main {
 	public static boolean primeNum(int n) { //소수일 때, true
 		if(n<2) {
 			return false;

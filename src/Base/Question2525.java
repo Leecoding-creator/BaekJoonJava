@@ -1,7 +1,6 @@
-package chep02;
 import java.util.Scanner;
 
-public class Question2525 {
+class Main {
 	public static void main(String[] args) {
 		int h, m, t;
 		Scanner sc = new Scanner(System.in);

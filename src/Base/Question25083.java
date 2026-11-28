@@ -1,6 +1,5 @@
-package chep06;
 
-public class Question25083 {
+class Main {
 	public static void main(String[] args) {
 		System.out.println("         ,r'\"7");
 		System.out.println("r`-_   ,'  ,/");

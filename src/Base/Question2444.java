@@ -1,8 +1,7 @@
-package chep06;
 
 import java.util.Scanner;
 
-public class Question2444 {
+class Main {
 	static void space(int n) {
 		for(int i=0; i<n; i++)
 			System.out.print(" ");

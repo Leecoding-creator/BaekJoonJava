@@ -1,8 +1,7 @@
-package chep09;
 
 import java.util.Scanner;
 
-public class Question2501 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		int p = sc.nextInt(); // 자연수

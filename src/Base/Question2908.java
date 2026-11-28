@@ -1,8 +1,7 @@
-package chep05;
 
 import java.util.Scanner;
 
-public class Question2908 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		String num1 = sc.next(), num2 = sc.next();

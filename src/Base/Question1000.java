@@ -1,8 +1,7 @@
-package Base;
 
 import java.util.Scanner;
 
-public class Question1000 { //upload (class name) -> Main
+class Main { //upload (class name) -> Main
 	
 	static int sum(int num1, int num2) { 
 		return num1 + num2;

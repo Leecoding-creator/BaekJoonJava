@@ -1,8 +1,7 @@
-package chep08;
 
 import java.util.Scanner;
 
-public class Question2720 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		final int QUEARTER = 25, DIME = 10, NICKEL = 5, PENNY = 1;

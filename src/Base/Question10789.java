@@ -1,8 +1,7 @@
-package chep07;
 
 import java.util.Scanner;
 
-public class Question10789 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		char[][] c = new char[5][15];

@@ -1,8 +1,7 @@
-package chep10;
 
 import java.util.Scanner;
 
-public class Question3009 {
+class Main {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		int x1 = sc.nextInt() , y1 = sc.nextInt();

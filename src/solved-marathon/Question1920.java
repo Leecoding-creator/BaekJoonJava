@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.StringTokenizer;
 
-public class Main {
+class Main {
     public static void main(String[] args) throws IOException {
         // 1. 고속 입력을 위한 세팅 (Scanner보다 훨씬 빠름!)
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
