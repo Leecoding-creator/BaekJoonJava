@@ -4,37 +4,42 @@ import java.util.*;
 class Main {
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
         while(true) {
             String s = br.readLine();
-            if (s.equals(".")) {
-                break;
-            }
-            Deque<Character> stack = new ArrayDeque<>();
             boolean b = true;
+            if(s.equals(".")) { //온점
+                break;
+            } 
+            Deque<Character> stack = new ArrayDeque<>();
             for(char c : s.toCharArray()) {
-                if(c=='('||c=='[') { //if c 가 소괄호 혹은 대괄호로 시작
-                    stack.push(c);
-                }  else if(c=='.') { //if c가 마침표
+                if(c=='.') { // 마침표
                     break;
-                } else if (c==')'||c==']') { //if c 가 소괄호 혹은 대괄호로 닫힘
-                    if(stack.isEmpty()) { //stack NULL
+                } 
+                if(c == '(' || c == '[') {
+                    stack.push(c);
+                    continue;
+                } else if(c == ')' || c == ']') {
+                    if(stack.isEmpty()) { //스택이 비어있음
                         b = false;
                         break;
-                    } else { //stack notNULL
-                        if (c==')'&&stack.peek()=='(') {
+                    } else { //스택이 비어있지 않음
+                        if(c == ')'&&stack.peek()=='(') {
                             stack.pop();
-                        } else if (c==']'&&stack.peek()=='[') {
+                        } else if(c == ']'&&stack.peek()=='[') {
                             stack.pop();
-                        } else { //짝이 맞지 않은 경우 ex) "(]"
+                        } else { // ex "(]"
                             b = false;
                             break;
                         }
-                    }
-                }if(!b) {
-                    break;
+                   }
                 }
+                
             }
-            System.out.println((stack.isEmpty()&&b)?"yes":"no");
+            if(!b) { break; }
+            sb.append((stack.isEmpty()&&b)?"yes":"no").append('\n');
         }
+        System.out.print(sb);
     }
 }
