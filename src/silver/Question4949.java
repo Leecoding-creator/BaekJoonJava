@@ -19,7 +19,6 @@ class Main {
                 } 
                 if(c == '(' || c == '[') {
                     stack.push(c);
-                    continue;
                 } else if(c == ')' || c == ']') {
                     if(stack.isEmpty()) { //스택이 비어있음
                         b = false;
@@ -33,11 +32,9 @@ class Main {
                             b = false;
                             break;
                         }
-                   }
+                    }
                 }
-                
             }
-            if(!b) { break; }
             sb.append((stack.isEmpty()&&b)?"yes":"no").append('\n');
         }
         System.out.print(sb);
