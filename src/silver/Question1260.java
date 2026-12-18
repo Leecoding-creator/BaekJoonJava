@@ -26,18 +26,13 @@ class Main {
             adj[b][a] = true; // 양방향 간선
         }
 
-        // 번호가 작은 정점부터 방문하기 위해 오름차순 정렬
-        for (int i = 1; i <= n; i++) {
-            Collections.sort(graph[i]);
-        }
-
         // DFS 실행
-        visited = new boolean[n + 1];
+        visited = new boolean[N + 1];
         dfs(V);
         sb.append("\n");
 
         // BFS 실행
-        visited = new boolean[n + 1];
+        visited = new boolean[N + 1];
         bfs(V);
 
         System.out.println(sb);
@@ -56,17 +51,17 @@ class Main {
 
     static void bfs(int start) {
         Queue<Integer> queue = new ArrayDeque<>();
-        queue.offer(start);
+        queue.add(start);
         visited[start] = true;
 
         while (!queue.isEmpty()) {
             int node = queue.poll();
             sb.append(node).append(" ");
 
-            for (int next : graph[node]) {
-                if (!visited[next]) {
-                    visited[next] = true;
-                    queue.offer(next);
+            for(int i=1; i<=N; i++) {
+                if(adj[node][i] && !visited[i]) {
+                    visited[i] = true;
+                    queue.add(i);
                 }
             }
         }
