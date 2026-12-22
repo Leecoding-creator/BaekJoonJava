@@ -12,7 +12,7 @@ class Main {
             point[i][1] = Integer.parseInt(st.nextToken());
         }
 
-        Arrays.sort(point, (a, b) -> (a[0]==b[0]) ? a[1]-b[1]:a[0]-b[0]);
+        Arrays.sort(point, (a, b) -> (a[1]==b[1]) ? a[0]-b[0]:a[1]-b[1]);
         StringBuilder sb = new StringBuilder();
         for(int i=0; i<N; i++) {
             sb.append(point[i][0]).append(' ').append(point[i][1]).append('\n');
