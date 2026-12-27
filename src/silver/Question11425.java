@@ -13,8 +13,9 @@ class Main {
             set.add(br.readLine());
         }
         while(M-->0) {
-            String s2 = br.readLine();
-            
+            if(set.contains(br.readLine())) {
+                count++;
+            }
         }
         System.out.println(count);
     }
