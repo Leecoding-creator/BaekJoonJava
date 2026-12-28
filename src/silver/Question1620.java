@@ -19,7 +19,7 @@ class Main {
             String s = br.readLine();
             if (Character.isDigit(s.charAt(0))) {
                 sb.append(names[Integer.parseInt(s)]).append('\n');
-            } else if (Character.isDigit(s.charAt(0))) {
+            } else {
                 sb.append(map.get(s)).append('\n');
             }
         }
