@@ -22,8 +22,8 @@ class Main {
         Collections.sort(result);
         StringBuilder sb = new StringBuilder();
         sb.append(result.size()).append('\n');
-        for(int i=0; i<result.size(); i++) {
-            sb.append(result[i]).append('\n');
+        for(String name : result) {
+            sb.append(name).append('\n');
         }
         System.out.println(sb);
     }
