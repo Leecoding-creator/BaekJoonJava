@@ -18,7 +18,7 @@ class Main {
 
         List<String> words = new ArrayList<>(map.keySet());
         Collections.sort(words, (a, b) ->
-        (map.get(a)!=map.get(b)?map.get(b) - map.get(a):
+        (!map.get(a).equals(map.get(b))?map.get(b) - map.get(a):
         (a.length()!=b.length()?(b.length() - a.length()):a.compareTo(b))));
 
         StringBuilder sb = new StringBuilder();
